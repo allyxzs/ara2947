@@ -1,0 +1,21 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local data and exports (local-first: keep the home chronicle out of git)
+*.local.json
+*.local.md
+exports/
+backups/
+
+# Logs and temporary files
+*.log
+tmp/
+.temp/
+
+# Node (tests run with plain node, no dependencies)
+node_modules/
