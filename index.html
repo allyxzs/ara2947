@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARA 2947 · Home Chronicler · Repairs</title><meta name="description" content="Small, safe fixes you can do yourself — and clear limits.">
+<style>
+:root{--c:#b45309;--soft:#fffbeb}*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:var(--soft);color:#1c1917}
+header{background:var(--c);color:#fff;padding:1.2rem}header h1{margin:.2rem 0;font-size:1.5rem}.icon{font-size:2.2rem}
+main{max-width:960px;margin:auto;padding:1rem;display:grid;gap:1rem}section{background:#fff;border-radius:14px;padding:1rem;box-shadow:0 2px 8px #0002}
+button,select,input,textarea{font:inherit;padding:.45rem .6rem;border-radius:8px;border:1px solid #a8a29e}button{background:var(--c);color:#fff;border:0;cursor:pointer;margin:.15rem}
+button.ghost{background:#fff;color:var(--c);border:1px solid var(--c)}
+.card{border:1px solid #e7e5e4;border-radius:10px;padding:.7rem;margin:.5rem 0}label{display:block;margin:.4rem 0}
+textarea{width:100%;min-height:90px}footer{text-align:center;padding:1rem;color:#57534e}
+.layout1 section{border-left:6px solid var(--c)}.layout2 section{border-top:6px solid var(--c)}
+.layout3 main{max-width:760px}.layout3 section{border-radius:4px}.layout4 section{border:2px dashed var(--c)}
+.bar{height:14px;background:#e7e5e4;border-radius:7px;overflow:hidden}.bar div{height:100%;background:var(--c)}
+</style></head><body class="layout2">
+<header><div class="icon">🔧</div><h1 id="h1"></h1><p id="tag"></p>
+<label>🌐 <select id="lang"><option value="en">English</option><option value="pt">Português</option><option value="es">Español</option></select></label></header>
+<main>
+<section><h2 id="toolH"></h2><div id="tool" data-tool="repairs"></div></section>
+<section><h2 id="factsH"></h2><input id="q" type="search" style="width:100%"><div id="facts"></div></section>
+<section><h2 id="quizH"></h2><div id="quiz"></div><button id="check"></button> <strong id="score"></strong><div id="feedback"></div></section>
+<section><h2 id="notesH"></h2><textarea id="notes"></textarea><p id="saveNote"></p></section>
+</main><footer>ARA 2947 · <a href="https://allyxzs.github.io/ara2999/" id="home"></a></footer>
+<script>
+const D={"num": 2947, "role": 2, "theme": "repairs", "kind": "checklist", "content": {"facts": [{"en": "Before any repair involving water, find and close the shut-off valve for that fixture or the home's main valve.", "es": "Antes de cualquier reparación con agua, localiza y cierra la llave de paso de ese punto o la llave general de la casa.", "pt": "Antes de qualquer reparo envolvendo água, localize e feche o registro daquele ponto ou o registro geral da casa."}, {"en": "Electrical work, gas lines and work at height are not do-it-yourself jobs: call a licensed professional for those.", "es": "El trabajo con electricidad, las tuberías de gas y el trabajo en altura no son tareas para hacer tú mismo: llama a un profesional autorizado para eso.", "pt": "Trabalho com eletricidade, tubulações de gás e trabalho em altura não são tarefas para fazer você mesmo: chame um profissional habilitado para isso."}, {"en": "Photographing parts before taking something apart makes reassembly much easier and shows the hardware store exactly what you need.", "es": "Fotografiar las piezas antes de desmontar algo facilita mucho el montaje y muestra a la ferretería exactamente lo que necesitas.", "pt": "Fotografar as peças antes de desmontar algo facilita muito a remontagem e mostra à loja de ferragens exatamente o que você precisa."}, {"en": "A dripping tap often wastes many litres of water per day, so fixing a worn washer pays for itself quickly.", "es": "Un grifo que gotea suele desperdiciar muchos litros de agua al día, así que cambiar una junta desgastada se paga rápidamente.", "pt": "Uma torneira pingando costuma desperdiçar muitos litros de água por dia, então trocar uma vedação gasta se paga rapidamente."}, {"en": "Using the right size of screwdriver or wrench prevents stripped screws and damaged fittings, which turn small jobs into big ones.", "es": "Usar el tamaño correcto de destornillador o llave evita tornillos pasados y piezas dañadas, que convierten trabajos pequeños en grandes.", "pt": "Usar o tamanho certo de chave de fenda ou chave inglesa evita parafusos espanados e peças danificadas, que transformam serviços pequenos em grandes."}, {"en": "If a repair involves structural damage, hidden leaks, mould over a large area or anything you do not understand, stop and call a professional.", "es": "Si una reparación implica daño estructural, fugas ocultas, moho en una zona amplia o algo que no entiendes, detente y llama a un profesional.", "pt": "Se um reparo envolver dano estrutural, vazamentos ocultos, mofo em área grande ou qualquer coisa que você não entenda, pare e chame um profissional."}], "items": [{"amount": 15, "detail": {"en": "Cover the overflow hole with a wet cloth, add some water, and plunge firmly several times. Never mix chemical drain cleaners with plunging.", "es": "Cubre el rebosadero con un paño mojado, añade un poco de agua y presiona el desatascador con firmeza varias veces. Nunca mezcles productos químicos desatascadores con el uso del desatascador.", "pt": "Cubra o ladrão (furo de transbordamento) com um pano molhado, acrescente um pouco de água e pressione a ventosa com firmeza várias vezes. Nunca misture produtos químicos desentupidores com o uso da ventosa."}, "name": {"en": "Unclog a sink with a plunger", "es": "Desatascar el fregadero con un desatascador", "pt": "Desentupir a pia com ventosa"}}, {"amount": 30, "detail": {"en": "Close the shut-off valve and open the tap to drain it before opening the tap body; take the old washer to the store to match the size.", "es": "Cierra la llave de paso y abre el grifo para vaciarlo antes de abrir el cuerpo del grifo; lleva la junta vieja a la tienda para acertar el tamaño.", "pt": "Feche o registro e abra a torneira para escoar a água antes de abrir o corpo da torneira; leve a vedação antiga à loja para acertar o tamanho."}, "name": {"en": "Replace a tap washer", "es": "Cambiar la junta del grifo", "pt": "Trocar a vedação da torneira"}}, {"amount": 10, "detail": {"en": "Tighten each screw by hand with the correct screwdriver; if a screw spins freely, the hole may need filler or a professional's help.", "es": "Aprieta cada tornillo a mano con el destornillador correcto; si un tornillo gira libremente, el agujero puede necesitar masilla o la ayuda de un profesional.", "pt": "Aperte cada parafuso à mão com a chave correta; se um parafuso girar livremente, o furo pode precisar de massa de reparo ou da ajuda de um profissional."}, "name": {"en": "Tighten loose door hinges", "es": "Apretar las bisagras sueltas de una puerta", "pt": "Apertar dobradiças soltas da porta"}}, {"amount": 20, "detail": {"en": "Press filler into the hole with a putty knife, let it dry as directed, sand lightly and touch up the paint; check for hidden wires or pipes before drilling anything new.", "es": "Presiona la masilla en el agujero con una espátula, déjala secar según las instrucciones, lija suavemente y retoca la pintura; comprueba si hay cables o tuberías ocultos antes de taladrar algo nuevo.", "pt": "Pressione a massa no furo com uma espátula, deixe secar conforme as instruções, lixe levemente e retoque a pintura; verifique se há fios ou canos escondidos antes de furar qualquer coisa nova."}, "name": {"en": "Fill a small nail hole in a wall", "es": "Tapar un pequeño agujero de clavo en la pared", "pt": "Tapar um pequeno furo de prego na parede"}}, {"amount": 10, "detail": {"en": "Unscrew the aerator by hand or with a cloth-protected wrench, rinse out grit and soak in vinegar; a weak flow is often just a clogged aerator.", "es": "Desenrosca el aireador a mano o con una llave protegida con un paño, enjuaga la suciedad y déjalo en remojo en vinagre; un flujo débil suele ser solo un aireador obstruido.", "pt": "Desenrosque o arejador à mão ou com uma chave protegida por pano, enxágue a sujeira e deixe de molho em vinagre; um fluxo fraco costuma ser só um arejador entupido."}, "name": {"en": "Clean a tap aerator", "es": "Limpiar el aireador del grifo", "pt": "Limpar o arejador da torneira"}}, {"amount": 10, "detail": {"en": "Lift the hinge caps and tighten the nuts underneath by hand, alternating sides; do not overtighten, as plastic parts can crack.", "es": "Levanta las tapas de las bisagras y aprieta las tuercas por debajo a mano, alternando los lados; no aprietes en exceso, porque las piezas de plástico pueden agrietarse.", "pt": "Levante as tampas das dobradiças e aperte as porcas por baixo à mão, alternando os lados; não aperte demais, pois peças de plástico podem rachar."}, "name": {"en": "Tighten a wobbly toilet seat", "es": "Apretar un asiento de inodoro flojo", "pt": "Apertar um assento de vaso sanitário bambo"}}], "name": {"en": "Repairs", "es": "Reparaciones", "pt": "Reparos"}, "quiz": [{"answer": 0, "options": [{"en": "Close the water shut-off valve", "es": "Cerrar la llave de paso del agua", "pt": "Fechar o registro de água"}, {"en": "Turn the tap on fully", "es": "Abrir el grifo del todo", "pt": "Abrir a torneira totalmente"}, {"en": "Remove the sink", "es": "Retirar el fregadero", "pt": "Retirar a pia"}], "q": {"en": "What should you do first before repairing a dripping tap?", "es": "¿Qué debes hacer primero antes de reparar un grifo que gotea?", "pt": "O que você deve fazer primeiro antes de consertar uma torneira pingando?"}}, {"answer": 1, "options": [{"en": "Tightening a loose door hinge screw", "es": "Apretar un tornillo suelto de la bisagra de una puerta", "pt": "Apertar um parafuso solto da dobradiça da porta"}, {"en": "Work on gas lines or the electrical panel", "es": "Trabajo en tuberías de gas o en el cuadro eléctrico", "pt": "Trabalho em tubulações de gás ou no quadro elétrico"}, {"en": "Unclogging a sink with a plunger", "es": "Desatascar un fregadero con un desatascador", "pt": "Desentupir uma pia com ventosa"}], "q": {"en": "Which of these should always be left to a licensed professional?", "es": "¿Cuál de estas tareas debe dejarse siempre a un profesional autorizado?", "pt": "Qual destas tarefas deve sempre ficar com um profissional habilitado?"}}, {"answer": 2, "options": [{"en": "It makes the repair legally binding", "es": "Hace que la reparación sea legalmente válida", "pt": "Isso torna o reparo juridicamente válido"}, {"en": "It replaces the need for tools", "es": "Sustituye la necesidad de herramientas", "pt": "Isso substitui a necessidade de ferramentas"}, {"en": "It makes reassembly easier and helps identify replacement parts", "es": "Facilita el montaje y ayuda a identificar las piezas de repuesto", "pt": "Isso facilita a remontagem e ajuda a identificar peças de reposição"}], "q": {"en": "Why photograph parts before taking something apart?", "es": "¿Por qué fotografiar las piezas antes de desmontar algo?", "pt": "Por que fotografar as peças antes de desmontar algo?"}}], "tagline": {"en": "Small, safe fixes you can do yourself — and clear limits.", "es": "Pequeñas reparaciones seguras para hacer tú mismo, con límites claros.", "pt": "Pequenos consertos seguros para fazer você mesmo — com limites claros."}, "terms": [{"def": {"en": "A valve that stops water flowing to a fixture or to the whole home; know where yours are before an emergency.", "es": "Una válvula que detiene el flujo de agua hacia un punto o hacia toda la casa; sabe dónde están las tuyas antes de una emergencia.", "pt": "Uma válvula que interrompe o fluxo de água para um ponto ou para a casa toda; saiba onde ficam os seus antes de uma emergência."}, "term": {"en": "Shut-off valve", "es": "Llave de paso", "pt": "Registro de água"}}, {"def": {"en": "A small rubber ring that seals a tap or connection; when it wears out, drips begin.", "es": "Un pequeño anillo de goma que sella un grifo o una conexión; cuando se desgasta, empiezan los goteos.", "pt": "Um pequeno anel de borracha que veda uma torneira ou conexão; quando se desgasta, começam os pingos."}, "term": {"en": "Washer (seal)", "es": "Junta", "pt": "Vedação"}}, {"def": {"en": "A rubber cup on a handle that uses pressure and suction to clear simple drain blockages.", "es": "Una ventosa de goma con mango que usa presión y succión para eliminar atascos sencillos de desagüe.", "pt": "Um copo de borracha com cabo que usa pressão e sucção para limpar entupimentos simples de ralo."}, "term": {"en": "Plunger", "es": "Desatascador", "pt": "Ventosa (desentupidor)"}}, {"def": {"en": "A small mesh fitting at a tap's outlet that mixes air into the stream and can clog with grit.", "es": "Una pequeña pieza con malla en la salida del grifo que mezcla aire con el chorro y puede obstruirse con suciedad.", "pt": "Uma pequena peça com tela na saída da torneira que mistura ar ao jato e pode entupir com sujeira."}, "term": {"en": "Aerator", "es": "Aireador", "pt": "Arejador"}}], "unit": {"en": "min", "es": "min", "pt": "min"}}, "str": {"en": {"facts": "Home facts", "search": "Search facts…", "quiz": "Quiz", "score": "Score", "check": "Check answers", "tool": "Theme tool", "notes": "My notes", "fav": "Favorite", "save": "Saved locally in your browser.", "correct": "Correct!", "wrong": "Not quite.", "home": "Catalog hub", "total": "Total", "selected": "Selected", "glossary": "Key terms", "servings": "Servings / guests", "scaled": "Scaled amounts", "width": "Room width (m)", "length": "Room length (m)", "area": "Room area (m²):", "piece": "Piece", "share": "of the room", "lux": "Target light (lux)", "lumens": "Lumens needed (approx.):", "wake": "Wake-up time", "bedtimes": "Suggested bedtimes (90-min cycles + ~14 min to fall asleep):", "cycles": "cycles", "add": "Add", "item": "Item", "qty": "Qty", "price": "Price each", "records": "My records", "remove": "Remove", "grandTotal": "Estimated total:", "reference": "Reference list", "volume": "Home volume to pack (m³)", "boxVol": "Box volume (m³)", "boxes": "Boxes needed (approx.):", "goal": "Savings goal (BRL)", "months": "Months", "monthly": "Save per month:", "pagesLeft": "Pages left", "pagesDay": "Pages per day", "days": "Days to finish:", "finish": "Finish date (approx.):", "plan": "My plan", "generate": "Generate", "checklist": "Checklist", "logTitle": "Title", "logDetail": "Detail"}, "pt": {"facts": "Fatos da casa", "search": "Buscar fatos…", "quiz": "Quiz", "score": "Pontos", "check": "Conferir respostas", "tool": "Ferramenta do tema", "notes": "Minhas notas", "fav": "Favorito", "save": "Salvo localmente no seu navegador.", "correct": "Correto!", "wrong": "Não foi dessa vez.", "home": "Hub catálogo", "total": "Total", "selected": "Selecionado", "glossary": "Termos-chave", "servings": "Porções / convidados", "scaled": "Quantidades ajustadas", "width": "Largura do cômodo (m)", "length": "Comprimento do cômodo (m)", "area": "Área do cômodo (m²):", "piece": "Móvel", "share": "do cômodo", "lux": "Luz desejada (lux)", "lumens": "Lúmens necessários (aprox.):", "wake": "Hora de acordar", "bedtimes": "Horários sugeridos para dormir (ciclos de 90 min + ~14 min para adormecer):", "cycles": "ciclos", "add": "Adicionar", "item": "Item", "qty": "Qtd.", "price": "Preço unitário", "records": "Meus registros", "remove": "Remover", "grandTotal": "Total estimado:", "reference": "Lista de referência", "volume": "Volume a embalar (m³)", "boxVol": "Volume da caixa (m³)", "boxes": "Caixas necessárias (aprox.):", "goal": "Meta de economia (R$)", "months": "Meses", "monthly": "Guardar por mês:", "pagesLeft": "Páginas restantes", "pagesDay": "Páginas por dia", "days": "Dias para terminar:", "finish": "Data de término (aprox.):", "plan": "Meu plano", "generate": "Gerar", "checklist": "Checklist", "logTitle": "Título", "logDetail": "Detalhe"}, "es": {"facts": "Datos del hogar", "search": "Buscar datos…", "quiz": "Cuestionario", "score": "Puntos", "check": "Revisar respuestas", "tool": "Herramienta del tema", "notes": "Mis notas", "fav": "Favorito", "save": "Guardado localmente en tu navegador.", "correct": "¡Correcto!", "wrong": "No es esa.", "home": "Hub catálogo", "total": "Total", "selected": "Seleccionado", "glossary": "Términos clave", "servings": "Porciones / invitados", "scaled": "Cantidades ajustadas", "width": "Ancho de la habitación (m)", "length": "Largo de la habitación (m)", "area": "Área de la habitación (m²):", "piece": "Mueble", "share": "de la habitación", "lux": "Luz deseada (lux)", "lumens": "Lúmenes necesarios (aprox.):", "wake": "Hora de despertar", "bedtimes": "Horarios sugeridos para dormir (ciclos de 90 min + ~14 min para dormirse):", "cycles": "ciclos", "add": "Añadir", "item": "Artículo", "qty": "Cant.", "price": "Precio unitario", "records": "Mis registros", "remove": "Quitar", "grandTotal": "Total estimado:", "reference": "Lista de referencia", "volume": "Volumen a embalar (m³)", "boxVol": "Volumen de la caja (m³)", "boxes": "Cajas necesarias (aprox.):", "goal": "Meta de ahorro (BRL)", "months": "Meses", "monthly": "Ahorrar por mes:", "pagesLeft": "Páginas restantes", "pagesDay": "Páginas por día", "days": "Días para terminar:", "finish": "Fecha de fin (aprox.):", "plan": "Mi plan", "generate": "Generar", "checklist": "Lista", "logTitle": "Título", "logDetail": "Detalle"}}, "toolTitle": {"en": "Safe repairs checklist", "pt": "Checklist de reparos seguros", "es": "Lista de reparaciones seguras"}, "roleNames": {"en": "Home Chronicler", "pt": "Cronista do Lar", "es": "Cronista del Hogar"}};
+const NS='ara2947:';
+let lang=localStorage.getItem(NS+'lang')||'en';
+const $=id=>document.getElementById(id);
+const S=()=>D.str[lang], C=()=>D.content;
+const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const num=v=>Number(v).toLocaleString(undefined,{maximumFractionDigits:2});
+function glossary(){return `<h3>${S().glossary}</h3>`+C().terms.map(t=>`<div class="card"><strong>${escH(t.term[lang])}</strong> — ${escH(t.def[lang])}</div>`).join('')}
+function reference(){return `<h3>${S().reference}</h3>`+C().items.map(i=>`<div class="card"><strong>${escH(i.name[lang])}</strong> · ${num(i.amount)} ${escH(C().unit[lang])}<br><small>${escH(i.detail[lang])}</small></div>`).join('')}
+function tool(){
+ const el=$('tool'), k=D.kind;
+ if(k==='scale'){
+  const base=C().base||1;
+  el.innerHTML=`<label>${S().servings} <input id="n" type="number" value="${base}" min="1"></label><h3>${S().scaled}</h3><div id="out"></div>`+glossary();
+  const upd=()=>{const f=Math.max(1,+$('n').value||base)/base;
+   $('out').innerHTML=C().items.map(i=>`<div class="card"><strong>${escH(i.name[lang])}</strong>: ${num(i.amount*f)} ${escH(C().unit[lang])}<br><small>${escH(i.detail[lang])}</small></div>`).join('')};
+  $('n').oninput=upd;upd();
+ }
+ else if(k==='checklist'){
+  const done=JSON.parse(localStorage.getItem(NS+'plan')||'[]');
+  el.innerHTML=`<h3>${S().checklist}</h3>`+C().items.map((i,x)=>`<label><input type="checkbox" class="ck" value="${x}" ${done.includes(x)?'checked':''}> <strong>${escH(i.name[lang])}</strong> · ${num(i.amount)} ${escH(C().unit[lang])}<br><small>${escH(i.detail[lang])}</small></label>`).join('')+
+  `<div class="bar"><div id="bar" style="width:0%"></div></div><p id="tot"></p><button id="gen">${S().generate}</button><div class="card" id="out"></div>`+glossary();
+  const upd=()=>{const sel=[...el.querySelectorAll('.ck:checked')];const tot=sel.reduce((a,y)=>a+C().items[y.value].amount,0);
+   $('bar').style.width=(sel.length/C().items.length*100)+'%';
+   $('tot').textContent=S().selected+': '+sel.length+'/'+C().items.length+' · '+S().total+': '+num(tot)+' '+C().unit[lang];
+   localStorage.setItem(NS+'plan',JSON.stringify(sel.map(y=>+y.value)))};
+  el.querySelectorAll('.ck').forEach(x=>x.onchange=upd);upd();
+  $('gen').onclick=()=>{const sel=[...el.querySelectorAll('.ck:checked')].map(y=>C().items[y.value].name[lang]);
+   $('out').textContent=S().plan+': '+(sel.join(' → ')||'—')};
+ }
+ else if(k==='area'){
+  el.innerHTML=`<label>${S().width} <input id="w" type="number" value="4" min="0.5" step="0.1"></label>
+  <label>${S().length} <input id="l" type="number" value="5" min="0.5" step="0.1"></label>
+  <label>${S().piece} <select id="sel">${C().items.map((i,x)=>`<option value="${x}">${escH(i.name[lang])} (${num(i.amount)} m²)</option>`).join('')}</select></label>
+  <div class="card" id="info"></div><p id="out"></p><div class="bar"><div id="bar" style="width:0%"></div></div>`+reference()+glossary();
+  const upd=()=>{const area=Math.max(0.1,+$('w').value)*Math.max(0.1,+$('l').value);const i=C().items[$('sel').value];
+   const pct=Math.min(100,i.amount/area*100);$('bar').style.width=pct+'%';
+   $('info').innerHTML=`<strong>${escH(i.name[lang])}</strong><br><small>${escH(i.detail[lang])}</small>`;
+   $('out').textContent=S().area+' '+num(area)+' · '+i.name[lang]+' = '+num(pct)+'% '+S().share};
+  ['w','l','sel'].forEach(id=>$(id).oninput=upd);upd();
+ }
+ else if(k==='lumens'){
+  el.innerHTML=`<label>${S().width} <input id="w" type="number" value="4" min="0.5" step="0.1"></label>
+  <label>${S().length} <input id="l" type="number" value="5" min="0.5" step="0.1"></label>
+  <label>${S().piece} <select id="sel">${C().items.map((i,x)=>`<option value="${x}">${escH(i.name[lang])} (${num(i.amount)} lux)</option>`).join('')}</select></label>
+  <label>${S().lux} <input id="lux" type="number" value="300" min="10" step="10"></label><p id="out"></p>`+reference()+glossary();
+  $('sel').onchange=()=>{$('lux').value=C().items[$('sel').value].amount;upd()};
+  const upd=()=>{const area=Math.max(0.1,+$('w').value)*Math.max(0.1,+$('l').value);
+   $('out').textContent=S().area+' '+num(area)+' · '+S().lumens+' '+num(Math.round(area*Math.max(10,+$('lux').value)))};
+  ['w','l','lux'].forEach(id=>$(id).oninput=upd);upd();
+ }
+ else if(k==='sleep'){
+  el.innerHTML=`<label>${S().wake} <input id="wake" type="time" value="07:00"></label><p id="out"></p>`+reference()+glossary();
+  const upd=()=>{const [h,m]=($('wake').value||'07:00').split(':').map(Number);const wake=h*60+m;
+   const opts=[6,5,4].map(c=>{let t=(wake-c*90-14)%1440;if(t<0)t+=1440;
+    return String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')+' ('+c+' '+S().cycles+')'});
+   $('out').textContent=S().bedtimes+' '+opts.join(' · ')};
+  $('wake').oninput=upd;upd();
+ }
+ else if(k==='shopping'){
+  el.innerHTML=`<label>${S().item} <input id="t1"></label><label>${S().qty} <input id="t2" type="number" value="1" min="1"></label>
+  <label>${S().price} <input id="t3" type="number" value="0" min="0" step="0.01"></label><button id="add">${S().add}</button>
+  <h3>${S().records}</h3><ul id="list"></ul><p id="tot"></p>`+reference()+glossary();
+  const draw=()=>{const a=JSON.parse(localStorage.getItem(NS+'shop')||'[]');
+   $('list').innerHTML=a.map((r,x)=>`<li><strong>${escH(r.t)}</strong> × ${r.q} — ${num(r.q*r.p)} <button data-rm="${x}" class="ghost">${S().remove}</button></li>`).join('');
+   $('tot').textContent=S().grandTotal+' '+num(a.reduce((s,r)=>s+r.q*r.p,0));
+   $('list').querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{a.splice(+b.dataset.rm,1);localStorage.setItem(NS+'shop',JSON.stringify(a));draw()})};
+  $('add').onclick=()=>{if(!$('t1').value.trim())return;const a=JSON.parse(localStorage.getItem(NS+'shop')||'[]');
+   a.push({t:$('t1').value,q:Math.max(1,+$('t2').value||1),p:Math.max(0,+$('t3').value||0)});
+   localStorage.setItem(NS+'shop',JSON.stringify(a));$('t1').value='';draw()};
+  draw();
+ }
+ else if(k==='log'){
+  el.innerHTML=`<label>${S().logTitle} <input id="t1"></label><label>${S().logDetail} <input id="t2"></label>
+  <button id="add">${S().add}</button><h3>${S().records}</h3><ul id="list"></ul>`+reference()+glossary();
+  const draw=()=>{const a=JSON.parse(localStorage.getItem(NS+'log')||'[]');
+   $('list').innerHTML=a.map((r,x)=>`<li><strong>${escH(r.t)}</strong> — ${escH(r.d)} <button data-rm="${x}" class="ghost">${S().remove}</button></li>`).join('');
+   $('list').querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{a.splice(+b.dataset.rm,1);localStorage.setItem(NS+'log',JSON.stringify(a));draw()})};
+  $('add').onclick=()=>{if(!$('t1').value.trim())return;const a=JSON.parse(localStorage.getItem(NS+'log')||'[]');
+   a.push({t:$('t1').value,d:$('t2').value});localStorage.setItem(NS+'log',JSON.stringify(a));$('t1').value=$('t2').value='';draw()};
+  draw();
+ }
+ else if(k==='boxes'){
+  el.innerHTML=`<label>${S().volume} <input id="vol" type="number" value="6" min="0.1" step="0.1"></label>
+  <label>${S().boxVol} <input id="bv" type="number" value="0.06" min="0.01" step="0.01"></label><p id="out"></p>`+reference()+glossary();
+  const upd=()=>{$('out').textContent=S().boxes+' '+Math.ceil(Math.max(0.1,+$('vol').value)/Math.max(0.01,+$('bv').value))};
+  $('vol').oninput=upd;$('bv').oninput=upd;upd();
+ }
+ else if(k==='savings'){
+  el.innerHTML=`<label>${S().goal} <input id="goal" type="number" value="3000" min="1"></label>
+  <label>${S().months} <input id="mo" type="number" value="12" min="1"></label><p id="out"></p>`+reference()+glossary();
+  const upd=()=>{$('out').textContent=S().monthly+' '+num(Math.max(1,+$('goal').value)/Math.max(1,+$('mo').value))};
+  $('goal').oninput=upd;$('mo').oninput=upd;upd();
+ }
+ else if(k==='reading'){
+  el.innerHTML=`<label>${S().pagesLeft} <input id="pl" type="number" value="240" min="1"></label>
+  <label>${S().pagesDay} <input id="pd" type="number" value="20" min="1"></label><p id="out"></p>`+reference()+glossary();
+  const upd=()=>{const days=Math.ceil(Math.max(1,+$('pl').value)/Math.max(1,+$('pd').value));
+   const d=new Date(Date.now()+days*86400000);
+   $('out').textContent=S().days+' '+days+' · '+S().finish+' '+d.toLocaleDateString()};
+  $('pl').oninput=upd;$('pd').oninput=upd;upd();
+ }
+}
+function render(){
+ document.documentElement.lang=lang==='pt'?'pt-BR':lang;$('lang').value=lang;
+ $('h1').textContent=`ARA ${D.num} · ${D.roleNames[lang]} · ${C().name[lang]}`;$('tag').textContent=C().tagline[lang];
+ $('toolH').textContent=S().tool+': '+D.toolTitle[lang];$('factsH').textContent=S().facts;$('q').placeholder=S().search;
+ $('quizH').textContent=S().quiz;$('check').textContent=S().check;$('notesH').textContent=S().notes;$('saveNote').textContent=S().save;$('home').textContent=S().home;
+ const favs=JSON.parse(localStorage.getItem(NS+'favs')||'[]');
+ const drawFacts=()=>{const q=$('q').value.toLowerCase();$('facts').innerHTML=C().facts.map((f,i)=>({f,i})).filter(x=>x.f[lang].toLowerCase().includes(q)).map(x=>`<div class="card">${escH(x.f[lang])} <button data-fav="${x.i}">${favs.includes(x.i)?'★':'☆'} ${S().fav}</button></div>`).join('');
+  $('facts').querySelectorAll('[data-fav]').forEach(b=>b.onclick=()=>{const i=+b.dataset.fav;const a=JSON.parse(localStorage.getItem(NS+'favs')||'[]');const j=a.indexOf(i);j<0?a.push(i):a.splice(j,1);localStorage.setItem(NS+'favs',JSON.stringify(a));render()})};
+ $('q').oninput=drawFacts;drawFacts();
+ $('quiz').innerHTML=C().quiz.map((qq,i)=>`<div class="card"><p>${escH(qq.q[lang])}</p>${qq.options.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${escH(o[lang])}</label>`).join('')}</div>`).join('');
+ $('score').textContent=S().score+': '+(localStorage.getItem(NS+'score')||'0');
+ tool();
+}
+$('check').onclick=()=>{let sc=0;const fb=C().quiz.map((qq,i)=>{const sel=document.querySelector(`input[name=q${i}]:checked`);const ok=sel&&+sel.value===qq.answer;if(ok)sc++;return (i+1)+'. '+(ok?S().correct:S().wrong)});localStorage.setItem(NS+'score',sc);$('score').textContent=S().score+': '+sc+'/3';$('feedback').innerHTML=fb.join('<br>')};
+$('lang').onchange=e=>{lang=e.target.value;localStorage.setItem(NS+'lang',lang);render()};
+$('notes').value=localStorage.getItem(NS+'notes')||'';$('notes').oninput=e=>localStorage.setItem(NS+'notes',e.target.value);
+render();
+</script></body></html>
